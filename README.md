@@ -1,6 +1,4 @@
-# screenshot-to-soul
-
-My live Lovable project. It received its very first visitor in December 2026.
-
-## About me
-I'm Midhun Chakravarthi R, a B.E. Artificial Intelligence & Data Science student (2027 batch) working toward a full-time software / frontend developer role after college.
+# Screenshot to Soul
+Learning project by Midhun Chakravarthi R, built with help from Peter (Muse). Originally made on Lovable, first visitor 23 Dec 2026.
+Upload a screenshot and generate a soulful caption. Built with HTML, CSS, JavaScript.
+Open index.html in browser.
